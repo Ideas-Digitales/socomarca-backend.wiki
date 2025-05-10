@@ -1,0 +1,4 @@
+# Levantamiento de requerimientos
+
+* ¿Qué datos se utilizan para el inicio de sesión? RUT y contraseña
+* ¿Cuál es la fuente de los usuarios (RUT)? El ERP Random
