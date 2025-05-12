@@ -1,36 +1,36 @@
 # Dummy data
 
 **200 POST /api/auth/token**
-rut: *cualquiera*
-password: "strongPassword"
+* rut: *cualquiera*
+* password: "strongPassword"
 
 **401 POST /api/auth/token**
-rut: *cualquiera*
-password: "wrong-password"
+* rut: *cualquiera*
+* password: "wrong-password"
 
 **200 POST /api/auth/restore/code**
-rut: *cualquiera excepto 111111111*
+* rut: *cualquiera excepto 111111111**
 
 **422 POST /api/auth/restore/code (RUT inválido no encontrado en la base de datos)**
-rut: 111111111
+* rut: 111111111
 
 **200 PUT /api/auth/restore/password**
-verification_code: 007007567
-password: New$trongPassw0rd
-password_confirmation: New$trongPassw0rd
+* verification_code: 007007567
+* password: New$trongPassw0rd
+* password_confirmation: New$trongPassw0rd
 
 **422 PUT /api/auth/restore/password (código inválido)**
-verification_code: *cualquiera distinto de 007007567*
-password: New$trongPassw0rd
-password_confirmation: New$trongPassw0rd
+* verification_code: *cualquiera distinto de 007007567*
+* password: New$trongPassw0rd
+* password_confirmation: New$trongPassw0rd
 
 **422 PUT /api/auth/restore/password (confirmación de contraseña inválida)**
-verification_code: 007007567
-password: Newstrongpassword
-password_confirmation: New$trongPassw0rd
+* verification_code: 007007567
+* password: Newstrongpassword
+* password_confirmation: New$trongPassw0rd
 
 **422 PUT /api/auth/restore/password (todos los campos inválidos)**
-verification_code: *cualquiera distinto de 007007567*
-password: *cualquiera distinto de New$trongPassw0rd*
-password_confirmation: *cualquiera distinto de New$trongPassw0rd*
+* verification_code: *cualquiera distinto de 007007567*
+* password: *cualquiera distinto de New$trongPassw0rd*
+* password_confirmation: *cualquiera distinto de New$trongPassw0rd*
 
