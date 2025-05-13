@@ -126,3 +126,84 @@
 **200 DELETE /api/addresses/:id**
 * `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
 * `params` id: *1*
+
+# Users / Endpoints
+
+**401 GET /api/users**
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**200 GET /api/users**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+
+**401 POST /api/users**
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**422 POST /api/users (todos los campos inválidos)**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `body` name: *null*
+* `body` email: *null*
+* `body` phone: *null*
+* `body` rut: *null*
+* `body` business_name: *null*
+* `body` is_active: *null*
+
+**201 POST /api/users**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `body` name: *Customer*
+* `body` email: *customer@email.com*
+* `body` phone: *998877665*
+* `body` rut: *20987654-3*
+* `body` business_name: *Business Store*
+* `body` is_active: *true*
+
+**401 GET /api/users/:id**
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+
+**422 GET /api/users/:id**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *distinto de un entero*
+
+**200 GET /api/users/:id**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+
+**401 PUT /api/users/:id**
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+
+**422 PUT /api/users/:id**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *distinto de un entero*
+
+**422 PUT /api/users/:id (todos los campos inválidos)**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+* `body` name: *null*
+* `body` email: *null*
+* `body` phone: *null*
+* `body` rut: *null*
+* `body` business_name: *null*
+* `body` is_active: *null*
+
+**200 PUT /api/users/:id**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+* `body` name: *Customer*
+* `body` email: *customer@email.com*
+* `body` phone: *998877665*
+* `body` rut: *20987654-3*
+* `body` business_name: *Business Store*
+* `body` is_active: *true*
+
+**401 DELETE /api/users/:id**
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+
+**422 DELETE /api/users/:id**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *distinto de un entero*
+
+**200 DELETE /api/users/:id**
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
