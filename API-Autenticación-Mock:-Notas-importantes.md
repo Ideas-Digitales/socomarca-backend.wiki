@@ -37,92 +37,92 @@
 # Addresses / Endpoints
 
 **401 GET /api/addresses**
-* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
 
 **200 GET /api/addresses**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
 
 **401 POST /api/addresses**
-* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
 
 **422 POST /api/addresses (todos los campos inválidos)**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* body address_line1: *null*
-* body address_line2: *null*
-* body postal_code: *null*
-* body is_default: *null*
-* body type: *null*
-* body phone: *null*
-* body contact_name: *null*
-* body user_id: *null*
-* body municipality_id: *null*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `body` address_line1: *null*
+* `body` address_line2: *null*
+* `body` postal_code: *null*
+* `body` is_default: *null*
+* `body` type: *null*
+* `body` phone: *null*
+* `body` contact_name: *null*
+* `body` user_id: *null*
+* `body` municipality_id: *null*
 
 **201 POST /api/addresses**
-* body header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* body address_line1: *Address Street #321*
-* body address_line2: *Small House*
-* body postal_code: *25700000*
-* body is_default: *true*
-* body type: *shipping*
-* body phone: *998877665*
-* body contact_name: *Contact*
-* body user_id: *1*
-* body municipality_id: *1*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `body` address_line1: *Address Street #321*
+* `body` address_line2: *Small House*
+* `body` postal_code: *25700000*
+* `body` is_default: *true*
+* `body` type: *shipping*
+* `body` phone: *998877665*
+* `body` contact_name: *Contact*
+* `body` user_id: *1*
+* `body` municipality_id: *1*
 
 **401 GET /api/addresses/:id**
-* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
 
 **422 GET /api/addresses/:id**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *distinto de un entero*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *distinto de un entero*
 
 **200 GET /api/addresses/:id**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
 
 **401 PUT /api/addresses/:id**
-* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
 
 **422 PUT /api/addresses/:id**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *distinto de un entero*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *distinto de un entero*
 
 **422 PUT /api/addresses/:id (todos los campos inválidos)**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
-* body address_line1: *null*
-* body address_line2: *null*
-* body postal_code: *null*
-* body is_default: *null*
-* body type: *null*
-* body phone: *null*
-* body contact_name: *null*
-* body user_id: *null*
-* body municipality_id: *null*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+* `body` address_line1: *null*
+* `body` address_line2: *null*
+* `body` postal_code: *null*
+* `body` is_default: *null*
+* `body` type: *null*
+* `body` phone: *null*
+* `body` contact_name: *null*
+* `body` user_id: *null*
+* `body` municipality_id: *null*
 
 **200 PUT /api/addresses/:id**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
-* body address_line1: *Address Street #321*
-* body address_line2: *Small House*
-* body postal_code: *25700000*
-* body is_default: *true*
-* body type: *shipping*
-* body phone: *998877665*
-* body contact_name: *Contact*
-* body user_id: *1*
-* body municipality_id: *1*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
+* `body` address_line1: *Address Street #321*
+* `body` address_line2: *Small House*
+* `body` postal_code: *25700000*
+* `body` is_default: *true*
+* `body` type: *shipping*
+* `body` phone: *998877665*
+* `body` contact_name: *Contact*
+* `body` user_id: *1*
+* `body` municipality_id: *1*
 
 **401 DELETE /api/addresses/:id**
-* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
+* `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
 
 **422 DELETE /api/addresses/:id**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *distinto de un entero*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *distinto de un entero*
 
 **200 DELETE /api/addresses/:id**
-* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* params id: *1*
+* `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* `params` id: *1*
