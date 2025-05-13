@@ -37,7 +37,34 @@
 # Addresses
 
 **401 GET /api/addresses**
-* <header> Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
 
 **200 GET /api/addresses**
-* <header> Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+
+**201 POST/api/addresses**
+* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**422 POST/api/addresses (todos los campos inválidos)**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* address_line1:
+* address_line2:
+* postal_code:
+* is_default:
+* type:
+* phone:
+* contact_name:
+* user_id:
+* municipality_id:
+
+**201 POST/api/addresses**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* address_line1: *Address Street #321*
+* address_line2: *Small House*
+* postal_code: *25700000*
+* is_default: *true*
+* type: *shipping*
+* phone: *998877665*
+* contact_name: *Contact*
+* user_id: *1*
+* municipality_id: *1*
