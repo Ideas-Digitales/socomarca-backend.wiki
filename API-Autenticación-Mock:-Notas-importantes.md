@@ -34,3 +34,10 @@
 * password: *cualquiera distinto de New$trongPassw0rd*
 * password_confirmation: *cualquiera distinto de New$trongPassw0rd*
 
+# Addresses
+
+**401 GET /api/addresses**
+* <header> Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**200 GET /api/addresses**
+* <header> Authorization: *eNdortIemARicAlTARMERaCTranthirO*
