@@ -34,7 +34,7 @@
 * password: *cualquiera distinto de New$trongPassw0rd*
 * password_confirmation: *cualquiera distinto de New$trongPassw0rd*
 
-# Addresses Endpoints
+# Addresses / Endpoints
 
 **401 GET /api/addresses**
 * header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
@@ -72,9 +72,50 @@
 **401 GET /api/addresses/:id**
 * header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
 
-**422 GET /api/addresses (todos los campos inválidos)**
+**422 GET /api/addresses/:id**
 * header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* id: *distinto de un entero*
 
 **200 GET /api/addresses/:id**
 * header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+
+**401 PUT /api/addresses/:id**
+* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**422 PUT /api/addresses/:id**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
 * id: *distinto de un entero*
+
+**422 PUT /api/addresses/:id (todos los campos inválidos)**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* address_line1: *null*
+* address_line2: *null*
+* postal_code: *null*
+* is_default: *null*
+* type: *null*
+* phone: *null*
+* contact_name: *null*
+* user_id: *null*
+* municipality_id: *null*
+
+**200 PUT /api/addresses/:id**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* address_line1: *Address Street #321*
+* address_line2: *Small House*
+* postal_code: *25700000*
+* is_default: *true*
+* type: *shipping*
+* phone: *998877665*
+* contact_name: *Contact*
+* user_id: *1*
+* municipality_id: *1*
+
+**401 DELETE /api/addresses/:id**
+* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**422 DELETE /api/addresses/:id**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* id: *distinto de un entero*
+
+**200 DELETE /api/addresses/:id**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
