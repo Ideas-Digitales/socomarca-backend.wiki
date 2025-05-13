@@ -34,7 +34,7 @@
 * password: *cualquiera distinto de New$trongPassw0rd*
 * password_confirmation: *cualquiera distinto de New$trongPassw0rd*
 
-# Addresses
+# Addresses Endpoints
 
 **401 GET /api/addresses**
 * header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
@@ -42,22 +42,22 @@
 **200 GET /api/addresses**
 * header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
 
-**201 POST/api/addresses**
+**401 POST /api/addresses**
 * header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
 
-**422 POST/api/addresses (todos los campos inválidos)**
+**422 POST /api/addresses (todos los campos inválidos)**
 * header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
-* address_line1:
-* address_line2:
-* postal_code:
-* is_default:
-* type:
-* phone:
-* contact_name:
-* user_id:
-* municipality_id:
+* address_line1: *null*
+* address_line2: *null*
+* postal_code: *null*
+* is_default: *null*
+* type: *null*
+* phone: *null*
+* contact_name: *null*
+* user_id: *null*
+* municipality_id: *null*
 
-**201 POST/api/addresses**
+**201 POST /api/addresses**
 * header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
 * address_line1: *Address Street #321*
 * address_line2: *Small House*
@@ -68,3 +68,13 @@
 * contact_name: *Contact*
 * user_id: *1*
 * municipality_id: *1*
+
+**401 GET /api/addresses/:id**
+* header Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
+
+**422 GET /api/addresses (todos los campos inválidos)**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+
+**200 GET /api/addresses/:id**
+* header Authorization: *eNdortIemARicAlTARMERaCTranthirO*
+* id: *distinto de un entero*
