@@ -1,4 +1,4 @@
-# Dummy data
+# Authentication Dummy data
 
 **200 POST /api/auth/token**
 * rut: *cualquiera*
@@ -34,7 +34,7 @@
 * password: *cualquiera distinto de New$trongPassw0rd*
 * password_confirmation: *cualquiera distinto de New$trongPassw0rd*
 
-# Addresses / Endpoints
+# Addresses dummy data
 
 **401 GET /api/addresses**
 * `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
@@ -127,7 +127,7 @@
 * `header` Authorization: *eNdortIemARicAlTARMERaCTranthirO*
 * `params` id: *1*
 
-# Users / Endpoints
+# Users dummy data
 
 **401 GET /api/users**
 * `header` Authorization: *distinto de eNdortIemARicAlTARMERaCTranthirO*
