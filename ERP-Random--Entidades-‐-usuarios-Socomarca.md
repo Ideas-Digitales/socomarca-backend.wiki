@@ -1,5 +1,6 @@
 La siguiente tabla describe los campos del objeto **Entidad**: 
 esto se obtiene a traves del enpoint http://seguimiento.random.cl:3003/web32/entidades?rten=77666333-5
+http://seguimiento.random.cl:3003/web32/entidades (todas las entidades)
 
 | Campo        | Descripción                            | Tipo            | Ejemplo                          |
 |--------------|----------------------------------------|-----------------|----------------------------------|
