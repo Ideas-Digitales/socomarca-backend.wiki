@@ -22,7 +22,7 @@ esto se obtiene a traves del enpoint
 | `EMAIL`      | Correo electrónico principal           | String          | `"last@empresa1.cl"`             |
 | `EMAILCOMER` | Correo electrónico comercial (opcional)| String          | `"second@empresa1.cl"`           |
 
-para obtner campos especificos :
+para obtener campos especificos :
 ```
 http://seguimiento.random.cl:3003/web32/entidades?rten=77666333-5&fields=IDMAEEN,TIEN,RTEN,SUEN,TIPOSUC,NOKOEN,FECREEN,SIEN,GIEN,PAEN,CIEN,CMEN,DTEN,UREN,DIEN
 ```
