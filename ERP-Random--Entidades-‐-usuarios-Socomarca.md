@@ -23,10 +23,11 @@ esto se obtiene a traves del enpoint
 | `EMAILCOMER` | Correo electrónico comercial (opcional)| String          | `"second@empresa1.cl"`           |
 
 para obtner campos especificos :
-´´´´
+```
 http://seguimiento.random.cl:3003/web32/entidades?rten=77666333-5&fields=IDMAEEN,TIEN,RTEN,SUEN,TIPOSUC,NOKOEN,FECREEN,SIEN,GIEN,PAEN,CIEN,CMEN,DTEN,UREN,DIEN
-´´´
+```
 <br>
 Consulta de region, comuna. ter1 CL (pais). ter2=13 numero region, ter3= comuna
-´´´
+```
 http://seguimiento.random.cl:3003/territorios?ter1=CL&ter2=13&ter3=13114
+```
