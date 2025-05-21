@@ -25,6 +25,7 @@ esto se obtiene a traves del enpoint
 para obtener campos especificos :
 ```
 http://seguimiento.random.cl:3003/web32/entidades?rten=77666333-5&fields=IDMAEEN,TIEN,RTEN,SUEN,TIPOSUC,NOKOEN,FECREEN,SIEN,GIEN,PAEN,CIEN,CMEN,DTEN,UREN,DIEN
+
 ```
 <br>
 Consulta de region, comuna. ter1 CL (pais). ter2=13 numero region, ter3= comuna
