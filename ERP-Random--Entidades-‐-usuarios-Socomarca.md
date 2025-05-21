@@ -29,6 +29,5 @@ http://seguimiento.random.cl:3003/web32/entidades?rten=77666333-5&fields=IDMAEEN
 ```
 <br>
 Consulta de region, comuna. ter1 CL (pais). ter2=13 numero region, ter3= comuna
-```
+
 http://seguimiento.random.cl:3003/territorios?ter1=CL&ter2=13&ter3=13114
-```
