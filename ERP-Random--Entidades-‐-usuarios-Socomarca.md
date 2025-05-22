@@ -31,3 +31,23 @@ http://seguimiento.random.cl:3003/web32/entidades?rten=77666333-5&fields=IDMAEEN
 Consulta de region, comuna. ter1 CL (pais). ter2=13 numero region, ter3= comuna
 
 http://seguimiento.random.cl:3003/territorios?ter1=CL&ter2=13&ter3=13114
+
+** Mapeo users Socomarca**
+| API (entidad)      | Tabla users             | Descripción                                 |
+|--------------------|-------------------------|---------------------------------------------|
+| `IDMAEEN`          | *(no guardar)*          | Solo para control interno, opcional         |
+| `NOKOEN`           | `name`                  | Nombre legal de la entidad                  |
+| `EMAIL`            | `email`                 | Correo electrónico principal                |
+| `KOEN`             | `rut`                   | RUT sin dígito verificador (único)          |
+| `SIEN`             | `business_name`         | Nombre comercial                            |
+
+### Mapeo Address
+
+| API (entidad) | addresses           | Notas                                 |
+|---------------|---------------------|---------------------------------------|
+| `DIEN`        | `address_line1`     | Dirección principal                   |
+| `CMEN`        | `municipality_id`   | Buscar en tabla `municipalities`      |
+| `DIEN`        | `phone`             | Telefono                              |
+| `NOKOEN`      | `contact_name`      | Nombre                                |
+
+
