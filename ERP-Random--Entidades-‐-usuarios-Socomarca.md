@@ -32,7 +32,7 @@ Consulta de region, comuna. ter1 CL (pais). ter2=13 numero region, ter3= comuna
 
 http://seguimiento.random.cl:3003/territorios?ter1=CL&ter2=13&ter3=13114
 
-** Mapeo users Socomarca**
+### Mapeo users Socomarca
 | API (entidad)      | Tabla users             | Descripción                                 |
 |--------------------|-------------------------|---------------------------------------------|
 | `IDMAEEN`          | *(no guardar)*          | Solo para control interno, opcional         |
