@@ -32,7 +32,6 @@ Se almacenan los datos de la API únicamente para poder hacer la sincronización
 
 ## Mapeo de Productos: 
 
-## 1. Mapeo de Campos
 | Campo API | Campo BD | Tipo | Descripción |
 |-----------|----------|------|-------------|
 | `KOPR` | `sku` | string | Código único del producto |
@@ -43,7 +42,6 @@ Se almacenan los datos de la API únicamente para poder hacer la sincronización
 
 ## Mapeo de Precios
 
-## 1. Mapeo de Campos
 | Campo API | Campo BD | Tipo | Descripción |
 |-----------|----------|------|-------------|
 | `kopr` | `product_id` | string | ID del producto |
@@ -51,7 +49,7 @@ Se almacenan los datos de la API únicamente para poder hacer la sincronización
 | `nombre` (unidad) | `unit` | string | Unidad de medida |
 | `prunneto[0]['f']` | `price` | decimal | Precio neto |
 
-## 2. Proceso de Sincronización
+### Proceso de Sincronización precios
 - Método: `updateOrCreate`
 - Claves únicas compuestas:
   - `product_id`
