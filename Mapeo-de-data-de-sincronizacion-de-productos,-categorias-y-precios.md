@@ -1,4 +1,6 @@
-# Mapeo de Categorias: API Random → Base de Datos Local
+#API Random → Base de Datos Local
+
+## Mapeo de Categorias: 
 
 [/app/Jobs/SyncRandomCategories.php]
 
@@ -28,7 +30,7 @@ Se almacenan los datos de la API únicamente para poder hacer la sincronización
 - Padre: Nivel 1
 
 
-# Mapeo de Productos: API Random → Base de Datos Local
+## Mapeo de Productos: 
 
 ## 1. Mapeo de Campos
 | Campo API | Campo BD | Tipo | Descripción |
@@ -39,7 +41,7 @@ Se almacenan los datos de la API únicamente para poder hacer la sincronización
 | `PFPR` | `subcategory_id` | foreign key | Código de subcategoría |
 
 
-# Mapeo de Datos: API Random → Base de Datos Local (Precios)
+## Mapeo de Precios
 
 ## 1. Mapeo de Campos
 | Campo API | Campo BD | Tipo | Descripción |
