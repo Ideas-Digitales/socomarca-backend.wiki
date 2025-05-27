@@ -1,6 +1,6 @@
 # Mapeo de Datos: API Random → Base de Datos Local
 
-[/home/javier/id/socomarca-backend/app/Jobs/SyncRandomCategories.php]
+[/app/Jobs/SyncRandomCategories.php]
 
 ## 1. Mapeo de Campos
 | Campo API | Campo BD | Tipo |
