@@ -62,13 +62,13 @@ POST /api/orders/pay
 Es necesario enviar el token por POST 
 
 **HTML de ejemplo**
-`<div class="example mt-10">`
-    `<p>Con el siguiente código se realiza la redirección: </p>`
-    `<code class="block"><pre>`
-    `<form method="post" action="https://webpay3gint.transbank.cl/webpayserver/initTransaction">`
-    `<input type="text" name="token_ws" value=""/>`
-    `<button type="submit">Enviar datos</button>`
-`</form>`
+`<div class="example mt-10">
+    <p>Con el siguiente código se realiza la redirección: </p>
+    <code class="block"><pre>
+    <form method="post" action="https://webpay3gint.transbank.cl/webpayserver/initTransaction">
+    <input type="text" name="token_ws" value=""/>
+    <button type="submit">Enviar datos</button>
+</form>`
 
 
 
