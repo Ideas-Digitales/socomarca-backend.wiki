@@ -62,6 +62,7 @@ POST /api/orders/pay
 Es necesario enviar el token por POST 
 
 **HTML de ejemplo**
+```
 <div class="example mt-10">
     <p>Con el siguiente código se realiza la redirección: </p>
     <code class="block"><pre>
@@ -69,6 +70,7 @@ Es necesario enviar el token por POST
     <input type="text" name="token_ws" value=""/>
     <button type="submit">Enviar datos</button>
 </form>
+```
 
 
 
