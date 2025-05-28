@@ -1,5 +1,8 @@
 ## 1. Creación de Orden desde el Carrito
 
+
+![](https://i.postimg.cc/6qRML50p/Diagrama-sin-t-tulo-drawio.png)
+
 ### 1.1 Endpoint
 ```
 POST /api/orders/create-from-cart
