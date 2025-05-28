@@ -1,5 +1,3 @@
-# Documentación del Flujo de Pagos
-
 ## 1. Creación de Orden desde el Carrito
 
 ### 1.1 Endpoint
