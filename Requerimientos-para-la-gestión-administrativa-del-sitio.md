@@ -24,7 +24,6 @@ Ninguna
 
 
 #Analisis de cosas pendientes
-Aquí tienes el contenido formateado en **Markdown**:
 
 ---
 
