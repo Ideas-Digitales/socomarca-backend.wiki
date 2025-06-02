@@ -24,128 +24,165 @@ Ninguna
 
 
 #Analisis de cosas pendientes
+Aquí tienes el contenido formateado en **Markdown**:
 
-Reporte de ventas
-https://socomarca-frontend.vercel.app/admin/total-de-ventas
-El field montos, tiene 2 campos, min y max.
-El cliente se puede escribir y seleccionar 
- - Se requiere agregar un endpoint, el UserController no tiene la posiblidad de buscar por nombre
-El calendario cambia los datos el grafico. 
- - Endpoint para obtener los datos del grafico, se requiere agregar un endpoint segun los filtros (montos, cliente, rango de fecha)
-Grafico "Total de ingresos" no cambia con los filtros.
- - Se requiere agregar un endpoint para el grafico de total de ingresos (Montos de venta)
+---
 
+# Panel de Administración - Revisión y Requerimientos
 
+## [[Reporte de Ventas](https://socomarca-frontend.vercel.app/admin/total-de-ventas)](https://socomarca-frontend.vercel.app/admin/total-de-ventas)
 
-Transacciones Exitosas
-https://socomarca-frontend.vercel.app/admin/transacciones-exitosas
-El field montos, tiene 2 campos, min y max.
-El cliente se puede escribir y seleccionar
- - Se requiere agregar un endpoint, el UserController no tiene la posiblidad de buscar por nombre
-El calendario cambia los datos el grafico. 
- - Endpoint para obtener los datos del grafico, se requiere agregar un endpoint segun los filtros (montos, cliente, rango de fecha)
-La tabla viene ordenada por fecha de creacion.
-Las acciones todas son "ver pedidos", que llevaran a otra pagina para ver el detalle
- - Se requiere agregar un endpoint para obtener los pedidos de la transaccion exitosa
+* El campo `montos` tiene dos campos: `min` y `max`.
+* El cliente se puede escribir y seleccionar.
 
+  * ✅ **Requiere endpoint**: `UserController` no permite buscar por nombre.
+* El calendario cambia los datos del gráfico.
 
-Cliente que mas compra (Figma)
-https://socomarca-frontend.vercel.app/admin/cliente-mas-compra
-404
+  * ✅ **Requiere endpoint**: Obtener datos del gráfico según filtros (`montos`, `cliente`, `rango de fecha`).
+* El gráfico "Total de ingresos" no cambia con los filtros.
 
+  * ✅ **Requiere endpoint**: Obtener datos del gráfico de total de ingresos (montos de venta).
 
-Productos con más ventas
-https://socomarca-frontend.vercel.app/admin/productos-mas-ventas
-Se puede filtar por cliente + categoria (Que categoria compro mas el cliente)
- - Se requiere agregar un endpoint, el UserController no tiene la posiblidad de buscar por nombre
- - Se requiere agregar un endpoint para obtener los productos mas vendidos
-El cliente se puede escribir y seleccionar (Consulta al backend)
-La tabla se ordena por la suma total del monto de venta, no por la cantidad de productos vendidos.
+---
 
+## [[Transacciones Exitosas](https://socomarca-frontend.vercel.app/admin/transacciones-exitosas)](https://socomarca-frontend.vercel.app/admin/transacciones-exitosas)
 
-Comunas con más ventas
-https://socomarca-frontend.vercel.app/admin/comunas-mas-ventas
-Se puede filtar por cliente + varias comunas (checkbox)
-El cliente se puede escribir y seleccionar (Consulta al backend)
-- Se requiere agregar un endpoint para obtener las comunas mas vendidas
-- Se requiere agregar un endpoint, el UserController no tiene la posiblidad de buscar por nombre y seleccionar varios 
-La tabla se ordena por la suma total del monto de venta, no por la cantidad de productos vendidos.
-- Se requiere agregar un endpoint para obtener las categorias mas vendidas
- 
+* El campo `montos` tiene dos campos: `min` y `max`.
+* El cliente se puede escribir y seleccionar.
 
-Categorías con más ventas
-https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas
-Se puede filtar por cliente + categoria (Que categoria compro mas el cliente)
- - Se requiere agregar un endpoint, el UserController no tiene la posiblidad de buscar por nombre
-El cliente se puede escribir y seleccionar (Consulta al backend)
-La tabla se ordena por la suma total del monto de venta, no por la cantidad de productos vendidos.
-- Se requiere agregar un endpoint para obtener las categorias mas vendidas
+  * ✅ **Requiere endpoint**: `UserController` no permite buscar por nombre.
+* El calendario cambia los datos del gráfico.
 
+  * ✅ **Requiere endpoint**: Obtener datos del gráfico según filtros (`montos`, `cliente`, `rango de fecha`).
+* La tabla se ordena por fecha de creación.
+* Las acciones son "Ver pedidos", que redirigen al detalle de la transacción.
 
-https://socomarca-frontend.vercel.app/admin/transacciones-fallidas
-El field montos, tiene 2 campos, min y max.
-El cliente se puede escribir y seleccionar (Consulta al backend)
-El calendario cambia los datos el grafico. 
-La tabla viene ordenada por fecha de creacion.
-Las acciones todas son "ver pedidos", que llevaran a otra pagina para ver el detalle
+  * ✅ **Requiere endpoint**: Obtener los pedidos de la transacción exitosa.
 
+---
 
-https://socomarca-frontend.vercel.app/admin/productos
-Buscador de productos por nombre, sku
-Filtros de categoria, por proveedor y orden
-La tabla se ordena por nombre del producto.
+## [[Cliente que más compra (Figma)](https://socomarca-frontend.vercel.app/admin/cliente-mas-compra)](https://socomarca-frontend.vercel.app/admin/cliente-mas-compra)
 
-Categorias
-https://socomarca-frontend.vercel.app/admin/categorias
-Solo lista las categorias y las busca por nombre
-Tambien se puede ordenar por...
+* ❌ Página no disponible (Error 404).
 
+---
 
-Clientes
-https://socomarca-frontend.vercel.app/admin/clientes
-Solo lista los clientes y los busca por nombre
-Tambien se puede ordenar por...
+## [[Productos con más ventas](https://socomarca-frontend.vercel.app/admin/productos-mas-ventas)](https://socomarca-frontend.vercel.app/admin/productos-mas-ventas)
 
-Informacion del sitio
-https://socomarca-frontend.vercel.app/admin/informacion-sitio
-Edita datos del sitio
-Incluir repetidor para las redessociales
+* Filtro por cliente + categoría (categoría más comprada por el cliente).
 
-Terminos y condiciones / Politica de privacidad
-https://socomarca-frontend.vercel.app/admin/politicas-privacidad / https://socomarca-frontend.vercel.app/admin/terminos-condiciones
-Editor WYSIWYG
+  * ✅ **Requiere endpoint**: Buscar cliente (`UserController`).
+  * ✅ **Requiere endpoint**: Obtener productos más vendidos.
+* Cliente se puede escribir y seleccionar.
+* La tabla se ordena por suma total del monto de venta, **no** por cantidad de productos vendidos.
 
-Preguntas frecuentes
-https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes 
-Se puede desactivar/activar la pagina
-Editor WYSIWYG con Repetidor
+---
 
-Mensaje de cliente (Slider Home)
-https://socomarca-frontend.vercel.app/admin/mensaje-cliente
-Sube 2 fotos y un mensaje.
-Las dimensiones de las son son "RECOMENDACIONES", no son requeridas
+## [[Comunas con más ventas](https://socomarca-frontend.vercel.app/admin/comunas-mas-ventas)](https://socomarca-frontend.vercel.app/admin/comunas-mas-ventas)
 
+* Filtro por cliente + varias comunas (checkbox).
+* Cliente se puede escribir y seleccionar.
 
-Listar usuario
-https://socomarca-frontend.vercel.app/users
-Tabla con lista de usuarios
-Se puede buscar por nombre o email
-Acciones de "Editar" y "Eliminar"
-Editar es un Lightbox (se puede cambiar la contraseña directamente)
-Se puede cambiar el rol del usuario
+  * ✅ **Requiere endpoint**: Obtener comunas con más ventas.
+  * ✅ **Requiere endpoint**: Buscar clientes y seleccionar múltiples (`UserController`).
+* La tabla se ordena por suma total del monto de venta, **no** por cantidad de productos vendidos.
 
+  * ✅ **Requiere endpoint**: Obtener categorías más vendidas.
 
-https://socomarca-frontend.vercel.app/create-user
-Crear usuario
-Se puede cambiar el rol del usuario
-Se puede cambiar la contraseña del usuario
-Los roles estan predefinidos, no se puede crear.
-Los permisos de los roles estan pendientes. (Crear con Laravel Policy)
+---
 
+## [[Categorías con más ventas](https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas)](https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas)
 
+* Filtro por cliente + categoría.
 
+  * ✅ **Requiere endpoint**: Buscar cliente (`UserController`).
+  * ✅ **Requiere endpoint**: Obtener categorías más vendidas.
+* Cliente se puede escribir y seleccionar.
+* La tabla se ordena por suma total del monto de venta, **no** por cantidad de productos vendidos.
 
+---
 
+## [[Transacciones Fallidas](https://socomarca-frontend.vercel.app/admin/transacciones-fallidas)](https://socomarca-frontend.vercel.app/admin/transacciones-fallidas)
+
+* Campo `montos`: `min` y `max`.
+* Cliente se puede escribir y seleccionar.
+* El calendario cambia los datos del gráfico.
+* Tabla ordenada por fecha de creación.
+* Acciones: "Ver pedidos" (redirige a detalles).
+
+---
+
+## [[Productos](https://socomarca-frontend.vercel.app/admin/productos)](https://socomarca-frontend.vercel.app/admin/productos)
+
+* Buscador por nombre o SKU.
+* Filtros: categoría, proveedor, orden.
+* Tabla ordenada por nombre del producto.
+
+---
+
+## [[Categorías](https://socomarca-frontend.vercel.app/admin/categorias)](https://socomarca-frontend.vercel.app/admin/categorias)
+
+* Lista de categorías.
+* Búsqueda por nombre.
+* Se puede ordenar por...
+
+---
+
+## [[Clientes](https://socomarca-frontend.vercel.app/admin/clientes)](https://socomarca-frontend.vercel.app/admin/clientes)
+
+* Lista de clientes.
+* Búsqueda por nombre.
+* Se puede ordenar por...
+
+---
+
+## [[Información del Sitio](https://socomarca-frontend.vercel.app/admin/informacion-sitio)](https://socomarca-frontend.vercel.app/admin/informacion-sitio)
+
+* Edita datos del sitio.
+* Incluir **repetidor** para redes sociales.
+
+---
+
+## [[Términos y Condiciones / Política de Privacidad](https://socomarca-frontend.vercel.app/admin/politicas-privacidad)](https://socomarca-frontend.vercel.app/admin/politicas-privacidad) / [[Link](https://socomarca-frontend.vercel.app/admin/terminos-condiciones)](https://socomarca-frontend.vercel.app/admin/terminos-condiciones)
+
+* Editor **WYSIWYG**.
+
+---
+
+## [[Preguntas Frecuentes](https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes)](https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes)
+
+* Se puede activar/desactivar la página.
+* Editor **WYSIWYG** con repetidor.
+
+---
+
+## [[Mensaje de Cliente (Slider Home)](https://socomarca-frontend.vercel.app/admin/mensaje-cliente)](https://socomarca-frontend.vercel.app/admin/mensaje-cliente)
+
+* Subida de 2 fotos y un mensaje.
+* Las dimensiones de las imágenes son **recomendaciones**, no requeridas.
+
+---
+
+## [[Listar Usuarios](https://socomarca-frontend.vercel.app/users)](https://socomarca-frontend.vercel.app/users)
+
+* Tabla con usuarios.
+* Búsqueda por nombre o email.
+* Acciones:
+
+  * **Editar** (modal tipo Lightbox, permite cambiar contraseña).
+  * **Eliminar**.
+* Cambio de rol disponible.
+
+---
+
+## [[Crear Usuario](https://socomarca-frontend.vercel.app/create-user)](https://socomarca-frontend.vercel.app/create-user)
+
+* Crear usuario con:
+
+  * Cambio de rol.
+  * Cambio de contraseña.
+* Roles están predefinidos.
+* Permisos de roles pendientes (**Laravel Policy**).
 
 
 
