@@ -24,12 +24,13 @@ Ninguna
 
 
 #Analisis de cosas pendientes
+Aquí tienes el contenido formateado en **Markdown**:
 
 ---
 
 # Panel de Administración - Revisión y Requerimientos
 
-## [[Reporte de Ventas](https://socomarca-frontend.vercel.app/admin/total-de-ventas)](https://socomarca-frontend.vercel.app/admin/total-de-ventas)
+## [Reporte de Ventas](https://socomarca-frontend.vercel.app/admin/total-de-ventas)
 
 * El campo `montos` tiene dos campos: `min` y `max`.
 * El cliente se puede escribir y seleccionar.
@@ -44,7 +45,7 @@ Ninguna
 
 ---
 
-## [[Transacciones Exitosas](https://socomarca-frontend.vercel.app/admin/transacciones-exitosas)](https://socomarca-frontend.vercel.app/admin/transacciones-exitosas)
+## [Transacciones Exitosas](https://socomarca-frontend.vercel.app/admin/transacciones-exitosas)
 
 * El campo `montos` tiene dos campos: `min` y `max`.
 * El cliente se puede escribir y seleccionar.
@@ -60,13 +61,13 @@ Ninguna
 
 ---
 
-## [[Cliente que más compra (Figma)](https://socomarca-frontend.vercel.app/admin/cliente-mas-compra)](https://socomarca-frontend.vercel.app/admin/cliente-mas-compra)
+## [Cliente que más compra (Figma)](https://socomarca-frontend.vercel.app/admin/cliente-mas-compra)
 
 * ❌ Página no disponible (Error 404).
 
 ---
 
-## [[Productos con más ventas](https://socomarca-frontend.vercel.app/admin/productos-mas-ventas)](https://socomarca-frontend.vercel.app/admin/productos-mas-ventas)
+## [Productos con más ventas](https://socomarca-frontend.vercel.app/admin/productos-mas-ventas)
 
 * Filtro por cliente + categoría (categoría más comprada por el cliente).
 
@@ -77,7 +78,7 @@ Ninguna
 
 ---
 
-## [[Comunas con más ventas](https://socomarca-frontend.vercel.app/admin/comunas-mas-ventas)](https://socomarca-frontend.vercel.app/admin/comunas-mas-ventas)
+## [Comunas con más ventas](https://socomarca-frontend.vercel.app/admin/comunas-mas-ventas)
 
 * Filtro por cliente + varias comunas (checkbox).
 * Cliente se puede escribir y seleccionar.
@@ -90,7 +91,7 @@ Ninguna
 
 ---
 
-## [[Categorías con más ventas](https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas)](https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas)
+## [Categorías con más ventas](https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas)
 
 * Filtro por cliente + categoría.
 
@@ -101,7 +102,7 @@ Ninguna
 
 ---
 
-## [[Transacciones Fallidas](https://socomarca-frontend.vercel.app/admin/transacciones-fallidas)](https://socomarca-frontend.vercel.app/admin/transacciones-fallidas)
+## [Transacciones Fallidas](https://socomarca-frontend.vercel.app/admin/transacciones-fallidas)
 
 * Campo `montos`: `min` y `max`.
 * Cliente se puede escribir y seleccionar.
@@ -111,7 +112,7 @@ Ninguna
 
 ---
 
-## [[Productos](https://socomarca-frontend.vercel.app/admin/productos)](https://socomarca-frontend.vercel.app/admin/productos)
+## [Productos](https://socomarca-frontend.vercel.app/admin/productos)
 
 * Buscador por nombre o SKU.
 * Filtros: categoría, proveedor, orden.
@@ -119,7 +120,7 @@ Ninguna
 
 ---
 
-## [[Categorías](https://socomarca-frontend.vercel.app/admin/categorias)](https://socomarca-frontend.vercel.app/admin/categorias)
+## [Categorías](https://socomarca-frontend.vercel.app/admin/categorias)
 
 * Lista de categorías.
 * Búsqueda por nombre.
@@ -127,7 +128,7 @@ Ninguna
 
 ---
 
-## [[Clientes](https://socomarca-frontend.vercel.app/admin/clientes)](https://socomarca-frontend.vercel.app/admin/clientes)
+## [Clientes](https://socomarca-frontend.vercel.app/admin/clientes)
 
 * Lista de clientes.
 * Búsqueda por nombre.
@@ -135,34 +136,36 @@ Ninguna
 
 ---
 
-## [[Información del Sitio](https://socomarca-frontend.vercel.app/admin/informacion-sitio)](https://socomarca-frontend.vercel.app/admin/informacion-sitio)
+## [Información del Sitio](https://socomarca-frontend.vercel.app/admin/informacion-sitio)
 
 * Edita datos del sitio.
 * Incluir **repetidor** para redes sociales.
 
 ---
 
-## [[Términos y Condiciones / Política de Privacidad](https://socomarca-frontend.vercel.app/admin/politicas-privacidad)](https://socomarca-frontend.vercel.app/admin/politicas-privacidad) / [[Link](https://socomarca-frontend.vercel.app/admin/terminos-condiciones)](https://socomarca-frontend.vercel.app/admin/terminos-condiciones)
+## [Términos y Condiciones / Política de Privacidad](https://socomarca-frontend.vercel.app/admin/politicas-privacidad)
+
+[Términos y condiciones](https://socomarca-frontend.vercel.app/admin/terminos-condiciones)
 
 * Editor **WYSIWYG**.
 
 ---
 
-## [[Preguntas Frecuentes](https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes)](https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes)
+## [Preguntas Frecuentes](https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes)
 
 * Se puede activar/desactivar la página.
 * Editor **WYSIWYG** con repetidor.
 
 ---
 
-## [[Mensaje de Cliente (Slider Home)](https://socomarca-frontend.vercel.app/admin/mensaje-cliente)](https://socomarca-frontend.vercel.app/admin/mensaje-cliente)
+## [Mensaje de Cliente (Slider Home)](https://socomarca-frontend.vercel.app/admin/mensaje-cliente)
 
 * Subida de 2 fotos y un mensaje.
 * Las dimensiones de las imágenes son **recomendaciones**, no requeridas.
 
 ---
 
-## [[Listar Usuarios](https://socomarca-frontend.vercel.app/users)](https://socomarca-frontend.vercel.app/users)
+## [Listar Usuarios](https://socomarca-frontend.vercel.app/users)
 
 * Tabla con usuarios.
 * Búsqueda por nombre o email.
@@ -174,7 +177,7 @@ Ninguna
 
 ---
 
-## [[Crear Usuario](https://socomarca-frontend.vercel.app/create-user)](https://socomarca-frontend.vercel.app/create-user)
+## [Crear Usuario](https://socomarca-frontend.vercel.app/create-user)
 
 * Crear usuario con:
 
@@ -182,8 +185,3 @@ Ninguna
   * Cambio de contraseña.
 * Roles están predefinidos.
 * Permisos de roles pendientes (**Laravel Policy**).
-
-
-
-
-
