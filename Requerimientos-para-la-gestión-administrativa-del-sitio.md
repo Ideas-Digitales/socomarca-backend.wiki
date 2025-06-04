@@ -93,11 +93,11 @@ Ninguna
 ## [Categorías con más ventas](https://socomarca-frontend.vercel.app/admin/categoria-mas-ventas)
 
 * Filtro por cliente + categoría.
-
   * ✅ **Requiere endpoint**: Buscar cliente (`UserController`).
   * ✅ **Requiere endpoint**: Obtener categorías más vendidas.
 * Cliente se puede escribir y seleccionar.
 * La tabla se ordena por suma total del monto de venta, **no** por cantidad de productos vendidos.
+  * ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 
 ---
 
@@ -106,72 +106,79 @@ Ninguna
 * Campo `montos`: `min` y `max`.
 * Cliente se puede escribir y seleccionar.
 * El calendario cambia los datos del gráfico.
+  * ✅ **Requiere endpoint**: Obtener los datos del gráfico según filtros (`montos`, `cliente`, `rango de fecha`).
 * Tabla ordenada por fecha de creación.
+* ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 * Acciones: "Ver pedidos" (redirige a detalles).
-
+* ✅ **Requiere endpoint**: Obtener los datos de la orden
 ---
 
 ## [Productos](https://socomarca-frontend.vercel.app/admin/productos)
 
 * Buscador por nombre o SKU.
+  * ✅ **Requiere endpoint**: para  buscar por nombre o SKU (Se podra usar el existente?)
 * Filtros: categoría, proveedor, orden.
+  * ✅ **Requiere endpoint**: Para cada uno de los filtros
 * Tabla ordenada por nombre del producto.
+  * ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 
 ---
 
 ## [Categorías](https://socomarca-frontend.vercel.app/admin/categorias)
 
 * Lista de categorías.
+  * ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 * Búsqueda por nombre.
+  * ✅ **Requiere endpoint**: Para buscar por el nombre de la categoria
 * Se puede ordenar por...
+  * ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 
 ---
 
 ## [Clientes](https://socomarca-frontend.vercel.app/admin/clientes)
 
 * Lista de clientes.
+  * ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 * Búsqueda por nombre.
 * Se puede ordenar por...
-
+  * ✅ **Requiere endpoint**: Para buscar por el nombre del cliente
 ---
 
 ## [Información del Sitio](https://socomarca-frontend.vercel.app/admin/informacion-sitio)
 
 * Edita datos del sitio.
-* Incluir **repetidor** para redes sociales.
-
+* Incluir **repetidor** para redes sociales. (No se si las opcines del select son estaticas)
+  * ✅ **Requiere endpoint**: Leer, Guardar la información del sitio
 ---
 
 ## [Términos y Condiciones / Política de Privacidad](https://socomarca-frontend.vercel.app/admin/politicas-privacidad)
-
-[Términos y condiciones](https://socomarca-frontend.vercel.app/admin/terminos-condiciones)
-
 * Editor **WYSIWYG**.
-
+* ✅ **Requiere endpoint**: Leer, Guardar la información de los terminos y condiciones / privacidad
 ---
 
 ## [Preguntas Frecuentes](https://socomarca-frontend.vercel.app/admin/preguntas-frecuentes)
-
-* Se puede activar/desactivar la página.
-* Editor **WYSIWYG** con repetidor.
-
+* Editor **WYSIWYG** con repetidor
+* ✅ **Requiere endpoint**: Leer, Guardar la información de las preguntas frecuentes
 ---
 
 ## [Mensaje de Cliente (Slider Home)](https://socomarca-frontend.vercel.app/admin/mensaje-cliente)
 
 * Subida de 2 fotos y un mensaje.
 * Las dimensiones de las imágenes son **recomendaciones**, no requeridas.
-
+* ✅ **Requiere endpoint**: Leer, Guardar la información del mensaje de cliente (includa la imagen)
 ---
 
 ## [Listar Usuarios](https://socomarca-frontend.vercel.app/users)
 
 * Tabla con usuarios.
+  * ✅ **Requiere endpoint**: Obtener los datos de la tabla.
 * Búsqueda por nombre o email.
+  * ✅ **Requiere endpoint**: Para buscar por el nombre o email del usuario
 * Acciones:
-
   * **Editar** (modal tipo Lightbox, permite cambiar contraseña).
+  * ✅ **Requiere endpoint**: Leer, Guardar la información del usuario
   * **Eliminar**.
+  * ✅ **Requiere endpoint**: Eliminar el usuario
 * Cambio de rol disponible.
 
 ---
@@ -179,7 +186,7 @@ Ninguna
 ## [Crear Usuario](https://socomarca-frontend.vercel.app/create-user)
 
 * Crear usuario con:
-
+  * ✅ **Requiere endpoint**: Leer, Guardar la información del usuario
   * Cambio de rol.
   * Cambio de contraseña.
 * Roles están predefinidos.
