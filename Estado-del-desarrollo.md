@@ -13,6 +13,15 @@ Se muestran las acciones que el API (backend) Socomarca es capaz de efectuar
 
 - [x] Consulta de la información del usuario autenticado
 
+# API Usuario
+
+- [x] Consulta de la lista de usuarios
+- [ ] Búsqueda de usuarios por nombre [Issue #149](https://github.com/Socomarca/socomarca-backend/issues/149)
+- [ ] Búsqueda de usuarios por rol [Issue 151](https://github.com/Socomarca/socomarca-backend/issues/151)
+- [ ] Registro de nuevo usuario
+- [ ] Actualización de un usuario
+- [ ] Eliminación de un usuario
+
 # API Direcciones
 
 - [x] Consulta de la lista de direcciones del usuario autenticado
