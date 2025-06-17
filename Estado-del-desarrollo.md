@@ -33,7 +33,7 @@ Se muestran las acciones que el API (backend) Socomarca es capaz de efectuar
 # API Categorías de producto
 
 - [x] Consulta de la lista de categorías de producto
-- [ ] Búsqueda de categorías por nombre #148
+- [ ] Búsqueda de categorías por nombre [Issue #148](https://github.com/Socomarca/socomarca-backend/issues/148)
 
 # API Favoritos
 
