@@ -21,9 +21,9 @@ delete-addresses [superadmin, admin, customer]
 read-customers [supervisor]
 
 ## Perfil del propio usuario
-read-profile [superadmin, admin, supervisor, editor, customer]  
+read-own-profile [superadmin, admin, supervisor, editor, customer]  
 update-profile [superadmin, admin, supervisor, editor]  
-update-password [customer]
+update-own-password [superadmin, admin, supervisor, editor, customer]
 
 ## Favoritos
 read-own-favorites [customer]  
