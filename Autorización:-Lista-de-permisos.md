@@ -78,7 +78,7 @@ read-all-system-config [superadmin, admin]
 update-system-config [superadmin, admin]
 
 ## Municipalidades
-update-municipalities
+update-municipalities [superadmin, admin]
 
 ## Regiones
 read-all-regions [superadmin, admin, supervisor, editor, customer]  
