@@ -61,7 +61,7 @@ update-faqs [superadmin, admin, editor]
 delete-faqs [superadmin, admin, editor]
 
 ## Reportes
-read-all-reports
+read-all-reports [superadmin, admin]
 
 ## Precios
 read-all-prices [superadmin, admin, supervisor, editor, customer]
