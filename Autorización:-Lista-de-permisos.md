@@ -16,7 +16,7 @@ update-own-password [superadmin, admin, supervisor, editor, customer]
 ## Direcciones
 read-all-addresses [superadmin, admin]  
 read-own-addresses [superadmin, admin, customer]  
-store-addresses [superadmin, admin, customer]  
+create-addresses [superadmin, admin, customer]  
 update-addresses [superadmin, admin, customer]  
 delete-addresses [superadmin, admin, customer]  
 
