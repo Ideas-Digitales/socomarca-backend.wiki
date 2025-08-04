@@ -1,10 +1,12 @@
-## Administradores (superadmin, admin)
+## Permisos sobre usuarios
 create-users [superadmin, admin]  
 create-admin-users [superadmin]  
-read-users [superadmin, admin] 
+read-users [superadmin, admin]  
 read-admin-users [superadmin]  
 update-users [superadmin, admin]  
-delete-users [superadmin, admin]
+delete-users [superadmin, admin]  
+_Los roles considerados administradores son: superadmin y admin_  
+_Los  roles considerados usuarios normales son: supervisor, editor y customer_
 
 ## Perfil del propio usuario
 read-own-profile [superadmin, admin, supervisor, editor, customer]  
