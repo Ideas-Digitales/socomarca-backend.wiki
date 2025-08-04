@@ -1,14 +1,15 @@
 ## Administradores (superadmin, admin)
-read-admins [superadmin]  
-create-admins [superadmin]  
-update-admins [superadmin]  
-delete-admins [superadmin]
-
-## Usuarios (supervisor, editor, customer)
-read-users [superadmin, admin]  
 create-users [superadmin, admin]  
+create-admin-users [superadmin]  
+read-users [superadmin, admin] 
+read-admin-users [superadmin]  
 update-users [superadmin, admin]  
 delete-users [superadmin, admin]
+
+## Perfil del propio usuario
+read-own-profile [superadmin, admin, supervisor, editor, customer]  
+update-profile [superadmin, admin, supervisor, editor]  
+update-own-password [superadmin, admin, supervisor, editor, customer]
 
 ## Direcciones
 read-all-addresses [superadmin, admin]  
@@ -18,12 +19,7 @@ update-addresses [superadmin, admin, customer]
 delete-addresses [superadmin, admin, customer]  
 
 ## Clientes
-read-customers [supervisor]
-
-## Perfil del propio usuario
-read-own-profile [superadmin, admin, supervisor, editor, customer]  
-update-profile [superadmin, admin, supervisor, editor]  
-update-own-password [superadmin, admin, supervisor, editor, customer]
+read-customers [supervisor]  
 
 ## Favoritos
 read-own-favorites [customer]  
