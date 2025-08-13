@@ -70,7 +70,7 @@ read-all-prices [superadmin, admin, supervisor, editor, customer]
 read-all-products [superadmin, admin, supervisor, editor, customer]
 
 ## Edición de contenido
-read-content-settings [superadmin, admin, editor]  
+read-content-settings [superadmin, admin, editor, customer]  
 update-content-settings [superadmin, admin, editor]
 
 ## Configuración del sistema
